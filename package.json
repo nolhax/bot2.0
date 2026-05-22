@@ -1,0 +1,25 @@
+{
+  "name": "discord-bot-2.0",
+  "version": "2.0.0",
+  "description": "Bot Discord avec système de niveaux et gestion de formulaires",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "levels"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
